@@ -1,13 +1,10 @@
 # Marcus Gatti
 
-**QA Manual Engineer** with hands-on experience in SaaS environments.
+**QA Engineer** · Manual, API & Mobile Testing · QA Processes
 
-Focused on manual testing, API validation, test design techniques, and QA process governance.
+I test SaaS web and mobile products in Agile teams, with a focus on structured manual testing, role-based access control and QA process governance.
 
----
-
-🔍 Currently open to QA opportunities — Junior or Mid-level  
-📍 Belo Horizonte, MG — Remote  
+📍 Belo Horizonte, Brazil — Remote / Hybrid
 
 <div>
   <a href="mailto:gattimarcussj@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a>
@@ -18,26 +15,32 @@ Focused on manual testing, API validation, test design techniques, and QA proces
 
 ## About me
 
-I worked as a QA Manual Engineer at DTI Digital, where I executed structured functional testing,
-regression cycles, API validation, complex permission hierarchies, feature flags, and release support.
+I'm a QA Engineer at PUCPR, testing a web and mobile product (Android and iOS) in an Agile team, after nearly two years as a QA Manual Engineer at DTI Digital.
 
-I apply Test Design Techniques (equivalence partitioning, boundary value analysis, decision tables)
-to translate complex business rules into precise, traceable test scenarios.
+Much of my work has been on role-based access control: validating permissions end to end, from the database through the API to the UI. I apply ISTQB test design techniques (equivalence partitioning, boundary value analysis, decision tables, error guessing) to turn complex business rules into clear, traceable test scenarios.
 
-Currently pursuing a B.Sc. in Software Engineering at PUC Minas.
+Process is where I care most. I co-create QA documentation and governance with my team, and I'm exploring how AI fits into the QA workflow.
+
+Preparing for the ISTQB CTFL v4.0 certification and completing a B.Sc. in Software Engineering at PUC Minas.
 
 ---
 
 ## Tech Stack
 
 **Testing & QA**  
-Cypress · Postman · DevTools · Jira · Confluence
+Azure DevOps (Test Plans) · Jira · Postman · BrowserStack · DevTools · Confluence
 
-**Languages & Tools**  
-JavaScript · SQL · Git · GitHub
+**Mobile**  
+Appium · Jest · Android Studio · TestFlight
+
+**Automation**  
+Cypress · JavaScript
+
+**Data & Tools**  
+SQL · Git · GitHub · Figma · Power BI
 
 **Methodologies**  
-Agile/Scrum · STLC · BDD/Gherkin · Test Design Techniques · API Testing · Cross-browser Testing
+Agile/Scrum · STLC · BDD/Gherkin · Test Design Techniques · API Testing · Mobile Testing
 
 ---
 
@@ -45,4 +48,4 @@ Agile/Scrum · STLC · BDD/Gherkin · Test Design Techniques · API Testing · C
 
 | Project | Description | Tech |
 |---|---|---|
-| [desafio-dti-cypress](https://github.com/M-Gatti/Desafio-dti) | E2E automated test suite covering authentication and account creation flows using BDD | Cypress · JavaScript |
+| [Desafio-dti](https://github.com/M-Gatti/Desafio-dti) | E2E test suite built for DTI Digital's technical challenge, covering authentication and sign-up flows with BDD scenarios | Cypress · JavaScript |
