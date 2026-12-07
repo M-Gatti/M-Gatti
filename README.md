@@ -34,7 +34,7 @@ Azure DevOps (Test Plans) · Jira · Postman · BrowserStack · DevTools · Conf
 Appium · Jest · Android Studio · TestFlight
 
 **Automation**  
-Cypress · JavaScript
+Playwright · Python · GitHub Actions · Cypress · JavaScript
 
 **Data & Tools**  
 SQL · Git · GitHub · Figma · Power BI
@@ -48,4 +48,6 @@ Agile/Scrum · STLC · BDD/Gherkin · Test Design Techniques · API Testing · M
 
 | Project | Description | Tech |
 |---|---|---|
+| [qa-engine](https://github.com/M-Gatti/qa-engine) | QA engine with one command per step: scripts run the tests, record evidence and attach it to Azure DevOps, AI writes cases and a person approves. Runs daily on GitHub Actions with a [public dashboard](https://m-gatti.github.io/qa-engine/) | Python · Playwright · GitHub Actions |
+| [qa-portfolio](https://github.com/M-Gatti/qa-portfolio) | [QA portfolio](https://m-gatti.github.io/qa-portfolio/): templates, test design techniques (ISTQB CTFL v4.0), QA flows and case studies, all on a fictional app | Markdown · HTML |
 | [Desafio-dti](https://github.com/M-Gatti/Desafio-dti) | E2E test suite built for DTI Digital's technical challenge, covering authentication and sign-up flows with BDD scenarios | Cypress · JavaScript |
